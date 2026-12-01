@@ -1,5 +1,5 @@
 {
-  "ultimo_id_visto": 101676,
+  "ultimo_id_visto": 101677,
   "proposicoes_vistas": [
     "61900",
     "61902",
@@ -885,11 +885,12 @@
     "101667",
     "101666",
     "101665",
-    "101664"
+    "101664",
+    "101677"
   ],
-  "ultima_execucao": "2026-11-30T19:12:19.928Z",
+  "ultima_execucao": "2026-12-01T08:12:07.775Z",
   "ultimos_por_tipo_ano": {
-    "REQ - Requerimento|2026": 318,
+    "REQ - Requerimento|2026": 319,
     "PLO - Projeto de Lei Ordinária|2026": 337,
     "MSG - Mensagem|2026": 74,
     "MOC - Moção|2026": 16,
@@ -901,5 +902,5 @@
     "PLC - Projeto de Lei Complementar|2026": 11,
     "EMD - Emenda|2026": 1
   },
-  "ultimo_id_visto_api": 101676
+  "ultimo_id_visto_api": 101677
 }
